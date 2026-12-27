@@ -12,5 +12,6 @@
 ## Как запустить
 
 ```bash
-pip install flask
+pip install -r requirements.txt
 python app.py
+```
